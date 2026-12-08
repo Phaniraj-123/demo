@@ -1,333 +1,255 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Berlin Crumb | Fresh Filled Berliners, Frazer Town, Bangalore</title>
-<meta name="description" content="Home bakery in Frazer Town, Bangalore. Fresh filled Berliners and bomboloni, made to order. Pre-order, takeaway or DM @berlin_crumb.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nosh Ecstatic - Luxury Hampers & Artisan Bakes | Personalized Gifting Pan India</title>
+<meta name="description" content="Luxury hampers, artisan bakes and personalised gifting for every occasion. Pan India delivery from Mumbai. 10,700+ hampers completed.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--br:#4A2C1A;--br2:#6b4129;--cr:#FFF8EE;--cr2:#FFE6C7;--go:#E8B86D;--ca:#C98B4B;--sg:#fff;--r:18px}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font:400 16px/1.65 Nunito,system-ui,sans-serif;background:var(--cr);color:var(--br);overflow-x:hidden}
-h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.1}
-img{max-width:100%;display:block}
-button,input,select,textarea{font:inherit;color:inherit}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--go);outline-offset:2px}
-.wrap{max-width:1160px;margin:auto;padding:0 20px}
-section{padding:84px 0}
-h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:800;margin-bottom:12px}
-.sub{max-width:560px;opacity:.8;margin-bottom:36px}
-.btn{display:inline-block;border:0;cursor:pointer;background:var(--br);color:var(--cr);padding:13px 26px;border-radius:99px;font-weight:700;text-decoration:none;transition:.2s}
-.btn:hover{background:var(--br2);transform:translateY(-2px)}
-.btn.alt{background:transparent;border:2px solid var(--br);color:var(--br)}
-.btn.alt:hover{background:var(--br);color:var(--cr)}
-.btn.go{background:var(--go);color:var(--br)}
-.lg{width:44px;height:44px;flex:none}
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,248,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid #4a2c1a1a}
-.nav{display:flex;align-items:center;gap:14px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.35rem Fraunces,serif;margin-right:auto}
-.links{display:flex;gap:22px;font-weight:700}
-.links a{text-decoration:none;opacity:.8}.links a:hover{opacity:1}
-.cartb{position:relative;background:var(--cr2);border:0;border-radius:99px;padding:10px 16px;cursor:pointer;font-weight:700}
-.cartb b{background:var(--br);color:var(--cr);border-radius:99px;padding:1px 8px;margin-left:6px;font-size:.85rem}
-/* hero */
-.hero{padding:56px 0 90px;background:radial-gradient(circle at 80% 20%,var(--cr2),transparent 55%)}
-.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.6rem,6.5vw,5rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
-.hero p{font-size:1.15rem;max-width:480px;margin-bottom:26px}
-.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.badges span{background:var(--sg);border:1px solid #4a2c1a22;border-radius:99px;padding:6px 14px;font-weight:700;font-size:.9rem}
-.stack{position:relative;height:460px}
-.stack .ph{position:absolute;border-radius:50%;border:8px solid var(--sg);box-shadow:0 20px 40px #4a2c1a40}
-.stack .ph:nth-child(1){width:300px;height:300px;right:0;top:0;animation:drop 1s .1s both}
-.stack .ph:nth-child(2){width:250px;height:250px;left:0;top:150px;animation:drop 1s .35s both}
-.stack .ph:nth-child(3){width:210px;height:210px;right:50px;bottom:0;animation:drop 1s .6s both}
-@keyframes drop{from{opacity:0;transform:translateY(-60px) scale(.85)}}
-/* placeholder + img */
-.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--go),var(--ca))}
-.ph::after{content:"🍩";position:absolute;inset:0;display:grid;place-items:center;font-size:3rem}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .5s}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s}
-.step{background:var(--sg);border-radius:var(--r);padding:26px;text-align:center}
-.step i{font-style:normal;font-size:2.4rem;display:block;margin-bottom:6px}
-.step h3{font-size:1.25rem;margin-bottom:6px}
-.step p{font-size:.95rem;opacity:.8}
-/* menu */
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.filters button{background:var(--sg);border:2px solid var(--br);border-radius:99px;padding:8px 20px;font-weight:700;cursor:pointer}
-.filters button.on{background:var(--br);color:var(--cr)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
-.card{background:var(--sg);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px #4a2c1a14;transition:.3s}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #4a2c1a30}
-.card:hover img{transform:scale(1.08)}
-.card .ph{height:190px}
-.cb{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.cb h3{font-size:1.15rem}
-.cb p{font-size:.9rem;opacity:.75;flex:1}
-.veg{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:700;color:#2e7d32}
-.veg::before{content:"";width:12px;height:12px;border:2px solid #2e7d32;border-radius:2px;background:radial-gradient(circle,#2e7d32 35%,transparent 40%)}
-.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
-.price{font:800 1.2rem Fraunces,serif}
-.qty{display:inline-flex;align-items:center;background:var(--cr2);border-radius:99px}
-.qty button{width:30px;height:30px;border:0;background:none;font-size:1.2rem;cursor:pointer;font-weight:700}
-.qty span{min-width:20px;text-align:center;font-weight:700}
-.add{margin-top:8px;width:100%;padding:10px}
-/* drawer */
-.ov{position:fixed;inset:0;background:#2a150a88;opacity:0;visibility:hidden;transition:.3s;z-index:90}
-.ov.open{opacity:1;visibility:visible}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--cr);z-index:100;transform:translateX(100%);transition:.35s;display:flex;flex-direction:column}
-.drawer.open{transform:none}
-.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid #4a2c1a22}
-.x{background:none;border:0;font-size:1.8rem;cursor:pointer;line-height:1}
-.items{flex:1;overflow:auto;padding:14px 20px}
-.it{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px dashed #4a2c1a33}
-.it .ph{width:56px;height:56px;border-radius:12px;flex:none}.it .ph::after{font-size:1.4rem}
-.it div.i{flex:1;font-weight:700;font-size:.95rem}
-.it small{display:block;font-weight:400;opacity:.7}
-.rm{background:none;border:0;cursor:pointer;opacity:.6;font-size:1.1rem}
-.sum{padding:16px 20px;border-top:1px solid #4a2c1a22;background:var(--sg)}
-.sum div{display:flex;justify-content:space-between;margin-bottom:4px}
-.sum .tot{font:800 1.3rem Fraunces,serif}
-.sum small{display:block;opacity:.7;margin:6px 0 12px}
-.empty{text-align:center;opacity:.7;padding:50px 0}
-/* modal */
-.modal{position:fixed;inset:0;z-index:110;display:none;align-items:center;justify-content:center;padding:14px;background:#2a150acc}
-.modal.open{display:flex}
-.mb{background:var(--cr);border-radius:var(--r);width:min(560px,100%);max-height:94vh;overflow:auto;padding:26px;animation:pop .3s}
-@keyframes pop{from{opacity:0;transform:scale(.94)}}
-.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.f .full{grid-column:1/-1}
-label{font-weight:700;font-size:.88rem;display:block;margin-bottom:3px}
-input,select,textarea{width:100%;padding:11px 13px;border:2px solid #4a2c1a33;border-radius:12px;background:var(--sg)}
-input:focus,select:focus,textarea:focus{border-color:var(--br);outline:0}
-.pills{display:flex;gap:8px;flex-wrap:wrap}
-.pills label{display:flex;align-items:center;gap:6px;border:2px solid #4a2c1a33;border-radius:99px;padding:7px 14px;cursor:pointer;margin:0;background:var(--sg)}
-.pills input{width:auto}
-.pills label:has(input:checked){border-color:var(--br);background:var(--cr2)}
-.ok{text-align:center}.ok .big{font-size:3.4rem}
-.os{text-align:left;background:var(--sg);border-radius:12px;padding:14px;margin:14px 0;font-size:.92rem}
-.os div{display:flex;justify-content:space-between}
-/* reviews */
-.rate{display:inline-flex;align-items:center;gap:10px;background:var(--br);color:var(--cr);border-radius:99px;padding:8px 20px;font-weight:700;margin-bottom:30px}
-.rate b{font:800 1.6rem Fraunces,serif;color:var(--go)}
-.rv{background:var(--sg);border-radius:var(--r);padding:22px}
-.rv .st{color:var(--ca);letter-spacing:2px}
-.rv q{display:block;font:600 1.1rem/1.35 Fraunces,serif;margin:8px 0 12px;quotes:none}
-.rv small{opacity:.7}
-.gift{background:var(--br);color:var(--cr);border-radius:28px;padding:48px 30px;text-align:center}
-.gift .occ{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:24px 0 30px}
-.gift .occ span{background:#ffffff1a;border:1px solid #ffffff44;border-radius:99px;padding:10px 20px;font-weight:700}
-.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.info p{margin-bottom:14px}
-footer{background:var(--br);color:var(--cr);padding:50px 0 24px}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
-footer a{display:block;text-decoration:none;opacity:.8;margin-bottom:6px}footer a:hover{opacity:1}
-footer h4{font-family:Fraunces,serif;margin-bottom:10px;color:var(--go)}
-.copy{border-top:1px solid #ffffff22;margin-top:30px;padding-top:18px;font-size:.88rem;opacity:.75;text-align:center}
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}
-.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #0004;transition:.2s}
-.fab a:hover{transform:scale(1.1)}
-.rev{opacity:0;transform:translateY(26px);transition:.7s}.rev.in{opacity:1;transform:none}
-@media(max-width:820px){.links{display:none}.hg,.cg,.fg{grid-template-columns:1fr}.stack{height:360px}.stack .ph:nth-child(1){width:220px;height:220px}.stack .ph:nth-child(2){width:180px;height:180px;top:130px}.stack .ph:nth-child(3){width:150px;height:150px}section{padding:60px 0}.nav .btn{padding:10px 16px}}
-@media(max-width:480px){.f{grid-template-columns:1fr}.brand span{font-size:1.1rem}.nav .btn{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute"><symbol id="lg" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#FFE6C7" stroke="#4A2C1A" stroke-width="1.5"/><text x="24" y="31" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="21" fill="#4A2C1A">BC</text></symbol></svg>
-
-<header><div class="wrap nav">
-<a class="brand" href="#top"><svg class="lg"><use href="#lg"/></svg><span>Berlin Crumb</span></a>
-<nav class="links"><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#gifting">Gifting</a><a href="#contact">Contact</a></nav>
-<button class="cartb" id="cartBtn" aria-label="Open cart">🛒 <span id="cTot">₹0</span><b id="cCnt">0</b></button>
-<a class="btn" href="#menu">Order now</a>
-</div></header>
+:root{--cr:#FFF9F2;--mr:#5C1A1A;--go:#C9A86A;--bl:#F7E8E0;--tx:#222;--ln:rgba(92,26,26,.15)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Jost,sans-serif;background:var(--cr);color:var(--tx);font-weight:300;line-height:1.6}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--mr)}
+img{max-width:100%;display:block}button{font:inherit;cursor:pointer}
+.logo{letter-spacing:.35em;font-size:1.2rem;color:var(--go);text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(255,249,242,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:20px;padding:14px 5%;justify-content:space-between}
+nav{display:flex;gap:22px}nav a{color:var(--tx);text-decoration:none;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.hr{display:flex;gap:12px;align-items:center}
+.btn{border:1px solid var(--mr);background:var(--mr);color:var(--cr);padding:11px 24px;border-radius:30px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block}
+.btn.o{background:none;color:var(--mr)}.btn.g{background:var(--go);border-color:var(--go);color:#fff}.btn.sm{padding:8px 16px}
+.ic{background:none;border:0;font-size:1.3rem;position:relative}.ic b{position:absolute;top:-6px;right:-8px;background:var(--mr);color:#fff;border-radius:50%;font-size:.65rem;width:17px;height:17px;display:grid;place-items:center}
+#burger{display:none}
+section{padding:80px 5%;max-width:1250px;margin:auto}
+.lb{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--go);text-align:center}
+.t{text-align:center;font-size:clamp(1.9rem,4vw,2.8rem);margin:6px 0 36px}
+.hero{text-align:center;padding:110px 5% 80px;background:linear-gradient(var(--bl),var(--cr));max-width:none}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.1}.hero p{max-width:540px;margin:18px auto 30px}
+.hero .btn{margin:5px}.tr{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:40px;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mr)}
+.bar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.chip{border:1px solid var(--ln);background:none;padding:8px 20px;border-radius:30px;font-size:.8rem;color:var(--tx)}.chip.on{background:var(--mr);color:#fff}
+.tools{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+input,select,textarea{font:inherit;padding:11px 14px;border:1px solid var(--ln);border-radius:10px;background:#fff;width:100%}
+.tools input{max-width:280px}.tools select{max-width:200px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:24px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(92,26,26,.07);display:flex;flex-direction:column;position:relative}
+.card img{aspect-ratio:1;object-fit:cover;width:100%;cursor:pointer}.cb{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:1.15rem;line-height:1.2}.cb p{font-size:.82rem;flex:1}.pr{color:var(--mr);font-weight:500}.st{color:var(--go);font-size:.8rem}
+.cbtn{display:flex;gap:8px}.cbtn .btn{flex:1;padding:9px 6px;font-size:.7rem}
+.wl{position:absolute;top:10px;right:10px;background:#fff;border:0;border-radius:50%;width:34px;height:34px;color:var(--mr);font-size:1.1rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.box{background:var(--bl);border-radius:16px;padding:28px;text-align:center}.box h3{font-size:1.3rem}
+.bld{background:var(--bl);border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:34px;max-width:1100px;margin:auto}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.opts label{border:1px solid var(--ln);background:#fff;padding:7px 14px;border-radius:30px;font-size:.82rem;cursor:pointer}
+.opts input{display:none;width:auto}.opts input:checked+span{color:var(--mr);font-weight:500}.opts label:has(input:checked){border-color:var(--mr);background:var(--cr)}
+.bld h4{font-family:'Cormorant Garamond',serif;color:var(--mr);font-size:1.2rem;margin-top:4px}
+.sum{background:#fff;border-radius:16px;padding:24px;align-self:start}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.story img{border-radius:20px}
+blockquote{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--mr);border-left:2px solid var(--go);padding-left:16px;margin-top:18px}
+form.f{display:grid;gap:12px;max-width:560px;margin:auto}.f.two{grid-template-columns:1fr 1fr}
+.rev{background:#fff;border-radius:16px;padding:24px}.rev p{margin:8px 0;font-size:.9rem}.rev small{color:var(--mr)}
+details{border-bottom:1px solid var(--ln);padding:16px 0;max-width:760px;margin:auto}summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--mr)}
+footer{background:var(--mr);color:var(--cr);padding:56px 5% 24px}footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;max-width:1250px;margin:auto}
+footer a{color:var(--bl);display:block;text-decoration:none;font-size:.88rem}footer h4{color:var(--go);letter-spacing:.2em;font-size:.75rem;text-transform:uppercase;margin-bottom:10px}
+.cp{text-align:center;font-size:.75rem;margin-top:34px;opacity:.7}
+.ov{position:fixed;inset:0;background:rgba(34,34,34,.5);z-index:90;display:none}.ov.on{display:block}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--cr);z-index:100;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column;padding:22px;padding-top:max(22px,env(safe-area-inset-top))}
+#drawer.on{transform:none}#ci{flex:1;overflow:auto}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln);font-size:.85rem}.ci img{width:54px;border-radius:8px}.ci div{flex:1}
+.q{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln);border-radius:20px;padding:0 6px}.q button{border:0;background:none;font-size:1rem}
+.row{display:flex;justify-content:space-between;padding:4px 0;font-size:.9rem}.row.tot{font-weight:500;font-size:1.05rem;border-top:1px solid var(--ln);margin-top:6px;padding-top:10px}
+.pm{display:flex;gap:8px;margin:12px 0}.pm input{flex:1}
+#modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--cr);z-index:100;border-radius:20px;width:min(760px,92%);max-height:90vh;overflow:auto;display:none;grid-template-columns:1fr 1fr;gap:24px;padding:24px}#modal.on{display:grid}
+#modal img{border-radius:14px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,90px);background:var(--mr);color:#fff;padding:12px 24px;border-radius:30px;z-index:200;transition:.3s;font-size:.85rem}#toast.on{transform:translate(-50%,0)}
+#checkout{display:none;max-width:1100px}#checkout.on{display:block}
+.cg{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.ok{text-align:center;padding:40px 0}
+.fd{opacity:0;transform:translateY(24px);transition:.8s}.fd.v{opacity:1;transform:none}
+@media(max-width:860px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cr);flex-direction:column;padding:20px 5%;border-bottom:1px solid var(--ln)}nav.on{display:flex}#burger{display:block}.hide{display:none}
+.bld,.story,.cg,#modal{grid-template-columns:1fr}section{padding:56px 5%}.logo{font-size:.95rem}}
+</style></head><body>
+<header><a class="logo" href="#top">NOSH ECSTATIC</a>
+<nav id="nav"><a href="#shop">Shop</a><a href="#build">Build Your Hamper</a><a href="#occ">Occasions</a><a href="#story">Our Story</a><a href="#reviews">Reviews</a></nav>
+<div class="hr"><a class="btn sm g hide" id="wa1" target="_blank" rel="noopener">Enquire on WhatsApp</a><button class="ic" id="cartBtn" aria-label="Open cart">🛍<b id="cc">0</b></button><button class="ic" id="burger" aria-label="Menu">☰</button></div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap hg">
-<div>
-<h1>Soft, sugared, filled to order.</h1>
-<p><b>Fresh Filled Berliners.</b> Made fresh with love, one Berliner at a time, in our home kitchen in Frazer Town.</p>
-<a class="btn" href="#menu">Pre-order now</a> <a class="btn alt" href="#menu">View menu</a>
-<div class="badges"><span>Freshly made</span><span>Pre-order only</span><span>Frazer Town, Bangalore</span></div>
+<div id="store">
+<section class="hero"><p class="lb" style="margin:0">Luxury Hampers · Artisan Bakes · Gifting</p>
+<h1>Thoughtful Gifts.<br>Lasting Impressions.</h1>
+<p>Luxury hampers &amp; artisan bakes, personalised for every occasion. Pan India delivery.</p>
+<a class="btn" href="#shop">Shop Bestsellers</a><a class="btn o" href="#build">Build Your Hamper</a>
+<div class="tr"><span>10,700+ Hampers</span><span>Pan India</span><span>Customisable</span></div></section>
+
+<section id="shop"><p class="lb">The Collection</p><h2 class="t">Shop Bestsellers</h2>
+<div class="bar" id="occ"></div>
+<div class="tools"><input id="sq" type="search" placeholder="Search gifts…" aria-label="Search"><select id="ss" aria-label="Sort"><option value="">Sort: Popularity</option><option value="a">Price: Low to High</option><option value="d">Price: High to Low</option></select></div>
+<div class="grid" id="grid"></div></section>
+
+<section id="build"><p class="lb">Made By You</p><h2 class="t">Build Your Hamper</h2>
+<div class="bld"><div>
+<h4>1. Choose Box</h4><div class="opts" id="bx"></div>
+<h4>2. Choose 3–5 Fillings</h4><div class="opts" id="fl"></div>
+<h4>3. Personal Note</h4><input id="bn" placeholder="Recipient name" style="margin:8px 0"><textarea id="bt" rows="2" placeholder="Your message"></textarea>
+<h4 style="margin-top:14px">4. Budget</h4><div class="opts" id="bg"></div></div>
+<div class="sum"><h3>Your Hamper</h3><div id="bs" style="margin:12px 0;font-size:.9rem"></div><div class="row tot"><span>Total</span><span id="bp">₹0</span></div><p id="bw" style="font-size:.78rem;color:var(--mr);margin:8px 0"></p><button class="btn" id="badd" style="width:100%;margin-top:8px">Add Custom Hamper to Cart</button></div></div></section>
+
+<section><p class="lb">Why Us</p><h2 class="t">Why Nosh Ecstatic</h2><div class="cols">
+<div class="box"><h3>Thoughtfully Curated</h3><p>Personalised for every person and occasion.</p></div>
+<div class="box"><h3>Wholesome Ingredients</h3><p>Clean, natural recipes. No refined sugar or flour in signature bakes.</p></div>
+<div class="box"><h3>Beautiful Packaging</h3><p>Professional, premium packing, ready to gift.</p></div>
+<div class="box"><h3>Pan India On-Time</h3><p>Shipped from Mumbai to every corner of India, on time, guaranteed.</p></div></div></section>
+
+<section id="story"><div class="story"><img alt="Nosh Ecstatic gifting" id="simg"><div><p class="lb" style="text-align:left">Our Story</p><h2 style="font-size:2.4rem;margin:6px 0 14px">Gifting, made thoughtful</h2>
+<p>Founded in Mumbai by Prachi, Preeti &amp; Ronak with a mission to make gifting more thoughtful, delicious and wholesome. Every recipe is personally curated with natural ingredients, and our diyas are handcrafted by talented local artisans. 10,700+ hampers completed and counting.</p><blockquote>Gifting should feel as good as it looks.</blockquote></div></div></section>
+
+<section id="corp" style="background:var(--bl);max-width:none"><p class="lb">Corporate Gifting</p><h2 class="t">For Employees, Clients &amp; Partners</h2>
+<p style="text-align:center;margin:-20px 0 28px">Bulk orders welcome · Custom branding · Dedicated manager</p>
+<form class="f" id="cf"><input name="n" placeholder="Name" required><input name="c" placeholder="Company" required><div class="f two" style="display:grid;gap:12px"><input name="q" type="number" min="10" placeholder="Quantity" required><input name="b" placeholder="Budget per gift (₹)" required></div><input name="d" type="date" required><button class="btn">Submit Enquiry</button></form>
+<div id="cok" class="ok" style="display:none"><h3>Thank you! Our team will reach out shortly.</h3><br><a class="btn g wa" target="_blank" rel="noopener">Continue on WhatsApp</a></div></section>
+
+<section id="reviews"><p class="lb">Kind Words</p><h2 class="t">Reviews</h2><div class="cols" id="rv"></div></section>
+<section><p class="lb">Questions</p><h2 class="t">FAQ</h2>
+<details><summary>How long does delivery take?</summary><p>Orders ship from Mumbai and reach most cities in 3–6 days. Choose your delivery date at checkout.</p></details>
+<details><summary>Can I customise a hamper?</summary><p>Yes. Use Build Your Hamper or DM us on Instagram @nosh_ecstatic.</p></details>
+<details><summary>Do you take bulk orders?</summary><p>Absolutely, with custom branding and a dedicated manager.</p></details>
+<details><summary>What is the minimum order?</summary><p>There is no minimum for retail orders. Delivery is free above ₹2,000.</p></details>
+<details><summary>What is the shelf life?</summary><p>Our bakes stay fresh for 30–45 days in sealed jars. Please confirm exact dates on enquiry.</p></details></section>
 </div>
-<div class="stack" id="hs"></div>
-</div></section>
 
-<section id="story"><div class="wrap">
-<h2 class="rev">A small kitchen with patient hands</h2>
-<p class="sub rev">Berlin Crumb is a home bakery. Every dough is handmade, rested slowly, and every Berliner is filled only after you order.</p>
-<div class="steps">
-<div class="step rev"><i>🥣</i><h3>Dough</h3><p>Enriched dough kneaded by hand and proofed until pillowy.</p></div>
-<div class="step rev"><i>🍳</i><h3>Fry</h3><p>Fried gently to a golden ring with a soft, even crumb.</p></div>
-<div class="step rev"><i>🍫</i><h3>Fill</h3><p>Chocolate, lemon, custard or jam piped in fresh to order.</p></div>
-<div class="step rev"><i>✨</i><h3>Sugar</h3><p>Tossed in sugar, then boxed with twine and a ribbon.</p></div>
-</div></div></section>
-
-<section id="menu" style="background:var(--cr2)"><div class="wrap">
-<h2 class="rev">The menu</h2>
-<p class="sub rev">All Berliners are pre-order. Pick your flavours and choose a pickup or delivery slot at checkout.</p>
-<div class="filters" id="flt"></div>
-<div class="grid" id="grid"></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-<h2 class="rev">Loved in Bangalore</h2>
-<div class="rate rev"><b>4.9★</b> average from our regulars</div>
-<div class="grid" id="rv"></div>
-</div></section>
-
-<section id="gifting"><div class="wrap"><div class="gift rev">
-<h2>Boxes for every good reason</h2>
-<p>Tied with twine, finished with a ribbon, and a handwritten message if you like.</p>
-<div class="occ"><span>Birthdays</span><span>Thank-yous</span><span>Diwali</span><span>Christmas</span><span>Small gatherings</span></div>
-<button class="btn go" onclick="filt('g');go('menu')">Pre-order a gift box</button>
-</div></div></section>
-
-<section id="contact" style="background:var(--cr2)"><div class="wrap cg">
-<div class="info rev">
-<h2>Plan an order</h2>
-<p>Tell us what you need and we'll confirm the date and price on DM or WhatsApp.</p>
-<p><b>Instagram:</b> <a href="https://instagram.com/berlin_crumb" target="_blank" rel="noopener">@berlin_crumb</a></p>
-<p><b>Location:</b> Frazer Town, Bangalore</p>
-<p>Pre-order • Takeaway • DM to order</p>
-</div>
-<form id="cf" class="f rev" novalidate>
-<div><label for="cn">Name</label><input id="cn" required></div>
-<div><label for="cp">Phone</label><input id="cp" type="tel" required></div>
-<div><label for="cd">Date needed</label><input id="cd" type="date"></div>
-<div><label for="cx">Box / flavour</label><input id="cx" placeholder="e.g. Box of 8, Lemon Cloud"></div>
-<div class="full"><label for="cm">Message</label><textarea id="cm" rows="3"></textarea></div>
-<div class="full"><button class="btn" style="width:100%">Send request</button><p id="cok" role="status" style="margin-top:10px;font-weight:700"></p></div>
-</form>
-</div></section>
+<section id="checkout"><p class="lb">Secure Checkout</p><h2 class="t">Checkout</h2>
+<div id="cko"><a href="#" id="back" style="color:var(--mr);font-size:.85rem">← Continue shopping</a><br><br>
+<div class="cg"><form class="f" id="cof" style="max-width:none;margin:0"><h3>Delivery Details</h3>
+<input name="n" placeholder="Full name" required><input name="p" type="tel" pattern="[0-9]{10}" placeholder="Phone (10 digits)" required><textarea name="a" rows="2" placeholder="Address" required></textarea>
+<div class="f two" style="display:grid;gap:12px"><input name="c" placeholder="City" required><input name="z" pattern="[0-9]{6}" placeholder="Pincode" required></div>
+<label style="font-size:.8rem">Delivery date</label><input name="d" id="dd" type="date" required>
+<h3 style="margin-top:8px">Payment</h3><div class="opts"><label><input type="radio" name="pay" value="UPI" checked><span>UPI</span></label><label><input type="radio" name="pay" value="Card"><span>Card</span></label><label><input type="radio" name="pay" value="COD"><span>Cash on Delivery</span></label></div>
+<button class="btn">Place Order</button></form>
+<div class="sum"><h3>Order Summary</h3><div id="cs" style="margin:10px 0"></div><div id="ct"></div></div></div></div>
+<div id="cod" class="ok" style="display:none"><h2>Thank you for your order 🎁</h2><p>Order ID: <b id="oid"></b></p><p>We'll confirm on WhatsApp shortly.</p><br><a href="#" class="btn" id="cont">Back to Shop</a></div></section>
 </main>
 
-<footer><div class="wrap">
-<div class="fg">
-<div><a class="brand" href="#top" style="opacity:1;font-size:1.4rem"><svg class="lg"><use href="#lg"/></svg>Berlin Crumb</a><p style="margin-top:10px;opacity:.8">Fresh filled Berliners from Frazer Town, Bangalore.</p></div>
-<div><h4>Quick links</h4><a href="#story">Our story</a><a href="#reviews">Reviews</a><a href="#gifting">Gifting</a><a href="#contact">Contact</a></div>
-<div><h4>Menu</h4><a href="#menu" onclick="filt('c')">Chocolate</a><a href="#menu" onclick="filt('f')">Fruity</a><a href="#menu" onclick="filt('s')">Specials</a><a href="#menu" onclick="filt('g')">Gift boxes</a><a href="https://instagram.com/berlin_crumb" target="_blank" rel="noopener">Instagram</a></div>
-</div>
-<div class="copy">© 2026 Berlin Crumb. Made fresh with love in Frazer Town, Bangalore.</div>
-</div></footer>
-
-<div class="fab"><a href="#" id="waF" style="background:#25D366" aria-label="WhatsApp" target="_blank" rel="noopener">WA</a><a href="https://instagram.com/berlin_crumb" style="background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)" aria-label="Instagram DM" target="_blank" rel="noopener">IG</a></div>
+<footer><div class="in"><div><div class="logo">NOSH ECSTATIC</div><p style="font-size:.85rem;margin-top:10px">Personalized Gifting For Every Occasion</p></div>
+<div><h4>Quick Links</h4><a href="#shop">Shop</a><a href="#build">Build Your Hamper</a><a href="#story">Our Story</a><a href="#corp">Corporate Gifting</a></div>
+<div><h4>Occasions</h4><a href="#shop">Corporate</a><a href="#shop">Wedding</a><a href="#shop">Festive / Diwali</a><a href="#shop">Personal</a></div>
+<div><h4>Contact</h4><a href="https://instagram.com/nosh_ecstatic" target="_blank" rel="noopener">Instagram @nosh_ecstatic</a><a href="tel:9920731171">9920731171</a><a>Mumbai · Pan India</a></div></div>
+<p class="cp">© 2026 Nosh Ecstatic. All rights reserved.</p></footer>
 
 <div class="ov" id="ov"></div>
-<aside class="drawer" id="dr" aria-label="Cart">
-<div class="dh"><h3 style="font-size:1.4rem">Your cart</h3><button class="x" id="cx2" aria-label="Close cart">×</button></div>
-<div class="items" id="items"></div>
-<div class="sum" id="sum"></div>
-</aside>
-
-<div class="modal" id="md"><div class="mb" id="mb"></div></div>
+<aside id="drawer" aria-label="Cart"><div class="row"><h3>Your Cart</h3><button class="ic" id="cx" aria-label="Close">✕</button></div><div id="ci"></div>
+<div class="pm"><input id="pc" placeholder="Promo code"><button class="btn sm" id="pa">Apply</button></div><div id="cd"></div>
+<button class="btn" id="go" style="width:100%;margin-top:10px">Proceed to Checkout</button></aside>
+<div id="modal"></div><div id="toast"></div>
 
 <script>
-const WA="91XXXXXXXXXX"; // TODO: replace with the bakery WhatsApp number (country code + number, no +)
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const IM=["photo-1551024601-bec78aea704b","photo-1558961363-fa8fdf82db35","photo-1533910534207-90f31029a78e","photo-1587668178277-295251f900ce"];
-const im=(i,w=500)=>`<img loading="lazy" alt="" src="https://images.unsplash.com/${IM[i%4]}?auto=format&fit=crop&w=${w}&q=70" onerror="this.remove()">`;
-// [name, description, price, category c/f/s/g]
+/* ===== DATA: [name, description, price, occasions(c/w/f/p), emoji, rating, popularity] ===== */
 const P=[
-["Classic Chocolate Cloud","Fluffy dough with a silky chocolate cream centre.",140,"c"],
-["Milk Chocolate Berliner","Sweet, creamy milk chocolate filling, sugar-dusted.",130,"c"],
-["Dark Chocolate Berliner","Bittersweet dark chocolate ganache, rich and deep.",150,"c"],
-["Lemon Cloud","Bright lemon curd inside a soft sugared bun.",130,"f"],
-["Lemon Cloud Crunch","Lemon curd with a crisp sugar-crumb top.",140,"f"],
-["Blueberry Bliss","Plump blueberry compote, lightly tart and juicy.",140,"f"],
-["Custard Cream","Vanilla bean custard piped in fresh.",120,"s"],
-["Strawberry Jam","Classic Berliner with sweet strawberry jam.",110,"f"],
-["Mixed Berry Jam","A tangy blend of berries in every bite.",110,"f"],
-["Nutella Cloud","Generous hazelnut chocolate spread filling.",160,"c"],
-["Heart-Shaped Chocolate Berliner","Heart-shaped and filled with chocolate cream.",170,"s"],
-["Heart-Shaped Jam Berliner","Heart-shaped with sweet berry jam.",150,"s"],
-["Chocolate + Custard Duo","Two fillings in one: chocolate and vanilla custard.",160,"s"],
-["Salted Caramel Cloud","Buttery caramel with a pinch of sea salt.",150,"s"],
-["Pistachio Cream","Smooth roasted pistachio cream.",180,"s"],
-["Biscoff Crunch","Biscoff spread topped with cookie crumble.",170,"s"],
-["Oreo Cloud","Cookies and cream filling with Oreo crumbs.",150,"c"],
-["Coffee Mocha","Coffee cream with a chocolate ribbon.",150,"c"],
-["Mango Cloud (seasonal)","Fresh mango cream, available in season.",150,"f"],
-["Rose Pistachio","Rose-scented cream with crushed pistachio.",180,"s"],
-["Chocolate Cloud Cake (Christmas Special)","Festive chocolate cake with cloud-soft cream.",850,"g"],
-["Box of 4 Berliners","Four flavours of your choice, twine-tied.",520,"g"],
-["Box of 8 Berliners","Eight Berliners for sharing, ribbon-tied.",990,"g"],
-["Diwali Gift Box","Assorted Berliners in a festive box with a card.",1190,"g"],
-["Christmas Gift Box","Assorted Berliners with a red ribbon and a card.",1190,"g"],
-["Celebration / Gifting Box","Custom flavours and a handwritten message.",1290,"g"]
-].map((p,i)=>({id:i,n:p[0],d:p[1],p:p[2],c:p[3]}));
-const R=[["Ananya R.","Classic Chocolate Cloud",5,"Gooey chocolate, softest Berliner in Bangalore."],["Rohit M.","Diwali Gift Box",5,"Perfect Diwali gift box. Everyone at the office asked where it was from."],["Sneha K.","Lemon Cloud",5,"Lemon Cloud is a must-try. Tangy, light and not too sweet."],["Imran S.","Biscoff Crunch",5,"Still warm-soft the next morning. The crunch on top is great."],["Meera P.","Box of 8 Berliners",4,"Ordered for a small get-together. Packed beautifully and arrived on time."],["Joel D.","Nutella Cloud",5,"Generous filling, every bite. Easy pre-order on DM."]];
-let cart={},cat="all",card={};
-const rs=n=>"₹"+n.toLocaleString("en-IN");
-$("#hs").innerHTML=[0,1,2].map(i=>`<div class="ph">${im(i,600)}</div>`).join("");
-$("#waF").href=`https://wa.me/${WA}`;
-// menu
-const F=[["all","All"],["c","Chocolate"],["f","Fruity"],["s","Specials"],["g","Gift Boxes"]];
-$("#flt").innerHTML=F.map(f=>`<button data-c="${f[0]}">${f[1]}</button>`).join("");
-$("#flt").onclick=e=>e.target.dataset.c&&filt(e.target.dataset.c);
-function filt(c){cat=c;$$("#flt button").forEach(b=>b.classList.toggle("on",b.dataset.c==c));renderMenu()}
-function renderMenu(){
-$("#grid").innerHTML=P.filter(p=>cat=="all"||p.c==cat).map(p=>`<article class="card"><div class="ph">${im(p.id)}</div><div class="cb"><span class="veg">Veg</span><h3>${p.n}</h3><p>${p.d}</p><div class="row"><span class="price">${rs(p.p)}</span><span class="qty"><button data-a="m${p.id}" aria-label="Less">−</button><span>${card[p.id]||1}</span><button data-a="p${p.id}" aria-label="More">+</button></span></div><button class="btn add" data-a="a${p.id}">Add to cart</button></div></article>`).join("")}
-$("#grid").onclick=e=>{const a=e.target.dataset.a;if(!a)return;const id=+a.slice(1),q=card[id]||1;
-if(a[0]=="m")card[id]=Math.max(1,q-1);if(a[0]=="p")card[id]=q+1;
-if(a[0]=="a"){cart[id]=(cart[id]||0)+q;card[id]=1;upd();open()}
-if(a[0]!="a")e.target.parentNode.querySelector("span").textContent=card[id]}
-// cart
-const tot=()=>Object.entries(cart).reduce((s,[i,q])=>s+P[i].p*q,0);
-function upd(){
-const ids=Object.keys(cart),t=tot(),off=Math.round(t*.1),cnt=ids.reduce((s,i)=>s+cart[i],0);
-$("#cCnt").textContent=cnt;$("#cTot").textContent=rs(t-off);
-$("#items").innerHTML=ids.length?ids.map(i=>`<div class="it"><div class="ph">${im(+i,120)}</div><div class="i">${P[i].n}<small>${rs(P[i].p)} each</small></div><span class="qty"><button data-k="m${i}">−</button><span>${cart[i]}</span><button data-k="p${i}">+</button></span><button class="rm" data-k="r${i}" aria-label="Remove">🗑</button></div>`).join(""):`<div class="empty">Your cart is empty.<br>Add a Berliner to start.</div>`;
-$("#sum").innerHTML=ids.length?`<div><span>Subtotal</span><span>${rs(t)}</span></div><div style="color:#2e7d32"><span>Festive offer (10%)</span><span>−${rs(off)}</span></div><div class="tot"><span>Total</span><span>${rs(t-off)}</span></div><small>Delivery charge, if any, is confirmed on DM based on your area. Takeaway from Frazer Town is free.</small><button class="btn" style="width:100%" id="co">Checkout</button>`:""}
-$("#items").onclick=e=>{const k=e.target.dataset.k;if(!k)return;const i=k.slice(1);
-if(k[0]=="p")cart[i]++;if(k[0]=="m"&&--cart[i]<1)delete cart[i];if(k[0]=="r")delete cart[i];upd()};
-$("#sum").onclick=e=>e.target.id=="co"&&checkout();
-function open(){$("#dr").classList.add("open");$("#ov").classList.add("open")}
-function shut(){$("#dr").classList.remove("open");$("#ov").classList.remove("open");$("#md").classList.remove("open")}
-$("#cartBtn").onclick=open;$("#cx2").onclick=shut;$("#ov").onclick=shut;
-document.onkeydown=e=>e.key=="Escape"&&shut();
-function go(id){document.getElementById(id).scrollIntoView({behavior:"smooth"})}
-// checkout
-function checkout(){shut();const d=new Date(Date.now()+864e5).toISOString().slice(0,10);
-$("#mb").innerHTML=`<div style="display:flex;justify-content:space-between"><h3 style="font-size:1.6rem">Checkout</h3><button class="x" onclick="shut()" aria-label="Close">×</button></div><p style="opacity:.75;margin-bottom:14px">All orders are pre-order. We confirm on WhatsApp or DM.</p>
-<form id="of" class="f" novalidate>
-<div><label for="on">Name</label><input id="on" required></div><div><label for="op">Phone</label><input id="op" type="tel" required></div>
-<div class="full"><label for="ow">WhatsApp number</label><input id="ow" type="tel" placeholder="Same as phone if blank"></div>
-<div class="full"><label>Pickup or delivery</label><div class="pills"><label><input type="radio" name="m" value="Pickup" checked>Pickup</label><label><input type="radio" name="m" value="Takeaway">Takeaway</label><label><input type="radio" name="m" value="Delivery">Delivery</label></div></div>
-<div class="full"><label for="oa">Address (for delivery, Frazer Town / Bangalore)</label><textarea id="oa" rows="2"></textarea></div>
-<div><label for="od">Date</label><input id="od" type="date" min="${d}" value="${d}" required></div>
-<div><label for="ot">Time slot</label><select id="ot"><option>10 am – 12 pm</option><option>12 pm – 2 pm</option><option>4 pm – 6 pm</option><option>6 pm – 8 pm</option></select></div>
-<div class="full"><label>Payment</label><div class="pills"><label><input type="radio" name="y" value="UPI" checked>UPI</label><label><input type="radio" name="y" value="Cash on Pickup">Cash on Pickup</label><label><input type="radio" name="y" value="Pay on Delivery">Pay on Delivery</label></div></div>
-<div class="full"><label for="oo">Order notes / gift message</label><textarea id="oo" rows="2"></textarea></div>
-<div class="full"><p id="er" role="alert" style="color:#b3261e;font-weight:700"></p><button class="btn" style="width:100%">Place order · ${rs(tot()-Math.round(tot()*.1))}</button></div></form>`;
-$("#md").classList.add("open");
-$("#of").onsubmit=e=>{e.preventDefault();const v=id=>$("#"+id).value.trim(),r=n=>document.querySelector(`[name=${n}]:checked`).value;
-const mode=r("m");
-if(!v("on")||v("op").replace(/\D/g,"").length<10)return $("#er").textContent="Enter your name and a 10-digit phone number.";
-if(mode=="Delivery"&&!v("oa"))return $("#er").textContent="Add a delivery address.";
-const t=tot(),off=Math.round(t*.1),L=Object.entries(cart).map(([i,q])=>`${q} x ${P[i].n} (${rs(P[i].p*q)})`);
-const msg=`Hi Berlin Crumb! Pre-order:\n${L.join("\n")}\nTotal after 10% festive offer: ${rs(t-off)}\nName: ${v("on")}\nPhone: ${v("op")}\n${mode}${mode=="Delivery"?": "+v("oa"):""}\nDate: ${v("od")}, ${v("ot")}\nPayment: ${r("y")}\nNotes: ${v("oo")||"-"}`;
-const num=(v("ow")||v("op")).replace(/\D/g,"");
-$("#mb").innerHTML=`<div class="ok"><div class="big">🎉</div><h3 style="font-size:1.8rem">Order placed, ${v("on")}!</h3><p>Send it to us on WhatsApp or DM so we can confirm your slot.</p>
-<div class="os">${L.map(l=>`<div>${l}</div>`).join("")}<hr style="margin:8px 0;border:0;border-top:1px dashed #4a2c1a55"><div><span>Festive offer (10%)</span><span>−${rs(off)}</span></div><div><b>Total</b><b>${rs(t-off)}</b></div><div style="margin-top:6px;opacity:.75"><span>${mode} · ${v("od")}, ${v("ot")}</span><span>${r("y")}</span></div></div>
-<a class="btn" style="background:#25D366;color:#fff;margin:4px" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(msg)}">Order via WhatsApp</a>
-<a class="btn alt" style="margin:4px" target="_blank" rel="noopener" href="https://instagram.com/berlin_crumb" onclick="navigator.clipboard&&navigator.clipboard.writeText(${JSON.stringify(msg).replace(/"/g,"&quot;")})">DM on Instagram @berlin_crumb</a>
-<p style="font-size:.82rem;opacity:.7;margin-top:8px">The Instagram button copies your order so you can paste it into the DM.</p><br><button class="btn" onclick="shut()">Done</button></div>`;
-cart={};upd()}}
-// reviews + contact
-$("#rv").innerHTML=R.map(r=>`<div class="rv rev"><span class="st">${"★".repeat(r[2])+"☆".repeat(5-r[2])}</span><q>“${r[3]}”</q><small><b>${r[0]}</b> · ${r[1]}</small></div>`).join("");
-$("#cf").onsubmit=e=>{e.preventDefault();$("#cok").textContent=!$("#cn").value.trim()||!$("#cp").value.trim()?"Please add your name and phone number.":"Thanks! We will confirm on DM / WhatsApp.";if($("#cn").value.trim()&&$("#cp").value.trim())e.target.reset()};
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&(x.target.classList.add("in"),io.unobserve(x.target))),{threshold:.12});
-$$(".rev").forEach(el=>io.observe(el));
-filt("all");upd();
-</script>
-</body>
-</html>
+["SĀMA Box – Garv Se Desi","Dry fruit cookies, Choco Delights (5 almond brittle + 5 rose delight) and oats cookies",1499,"fp","🎁",4.9,98],
+["Festive Diwali Hamper – Orange Box","Quinoa puffs, butterscotch pearls, ginger spice, rochers, truffle cashew, mocha bites, florentine, makhana mix",2499,"fc","🧡",5,97],
+["Festive Diwali Hamper – Pink Box","Jowar puff, assorted chocolates, rose delight, cashew & almond bites, cranberry",2299,"fp","💗",4.9,95],
+["Luxury Pedestal Cake Stand Gift Set","Cake stand, dry fruit or mithai platter, festive centrepiece",3999,"wf","🎂",4.8,80],
+["Ornate Glass Jars, Silver Filigree (Set of 2)","In a velvet box",2899,"wc","🏺",4.8,76],
+["Drinking Glasses Set of 8","With silver holders in velvet box",3499,"wc","🥂",4.7,70],
+["Painted Elephant Bottle + 2 Cups","Hand-painted motif set",2199,"fp","🐘",4.8,72],
+["Ornate Glass Water Bottle","With silver detailing",1799,"pc","🍾",4.7,66],
+["Silver Containers + Tray (Set of 2)","Elegant serving set",2599,"wf","🥈",4.8,69],
+["Dry Fruit Cookies Jar","Wholesome, no refined sugar",599,"fpc","🍪",4.9,92],
+["Oats A2 Ghee Cookies Jar","Buttery oats and A2 ghee",649,"fp","🥣",4.8,88],
+["Choco Delights Jar","Rich handcrafted chocolate",699,"fp","🍫",4.9,90],
+["Butterscotch Pearls Jar","Crunchy butterscotch bites",549,"fp","✨",4.7,78],
+["Oregano Cashew Jar","Savoury roasted cashews",599,"pc","🥜",4.7,74],
+["Zesty Cranberry Jar","Tangy cranberry bites",549,"fp","🍒",4.6,68],
+["Velvet Sapphires Jar","Signature soft bites",649,"fp","💎",4.8,73],
+["Power Puff Jar","Light, healthy puffed snack",499,"pc","🌾",4.6,64],
+["Assorted Chocolates Box","Curated chocolate selection",899,"fwp","🍬",4.8,85],
+["Rose Delight Box (5 pc)","Rose-infused delights",449,"wfp","🌹",4.9,86],
+["Cashew Bites Jar","Crunchy cashew goodness",599,"fp","🌰",4.7,71],
+["Almond Bites Jar","Premium almond bites",649,"fpc","🥇",4.7,70],
+["Chocolate Butterscotch Pearls Jar","Chocolate-coated pearls",599,"fp","🟤",4.7,67],
+["Flower-Shaped Metal Diya (Set of 2)","Handcrafted by local artisans",799,"f","🪔",4.9,89],
+["Personalised Keepsake Box","With bangles & florals",1999,"wp","💐",4.9,82],
+["Corporate Gift Hamper – Branded","Custom branding available",1899,"c","💼",4.8,84],
+["Wedding Gift Hamper – Velvet Box","Luxury wedding gifting",4999,"w","💍",5,79]];
+const OC={c:"Corporate",w:"Wedding",f:"Festive / Diwali",p:"Personal"};
+const BOX={Classic:399,"Luxury Velvet":899,"SĀMA Blue":649};
+const FIL=["Dry Fruit Cookies","Choco Delights","Rose Delight","Cashew Bites","Almond Bites","Butterscotch Pearls","Zesty Cranberry","Power Puff","Assorted Chocolates"];
+const BG=[["Under ₹1,000",0,1000],["₹1,000–2,500",1000,2500],["₹2,500–5,000",2500,5000],["₹5,000+",5000,1e9]];
+const FP=180,WA="919920731171";
+const $=s=>document.querySelector(s),inr=n=>"₹"+n.toLocaleString("en-IN");
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let cart=ld("nosh_cart",[]),wish=ld("nosh_wish",[]),promo=ld("nosh_promo",""),occ="all";
+/* Placeholder image: warm gradient + emoji, generated as inline SVG */
+const GR=[["#F7E8E0","#C9A86A"],["#FFF1DC","#5C1A1A"],["#F3D9CF","#C9A86A"],["#FBEFE6","#8a3a3a"]];
+function img(e,i){const g=GR[i%4];return"data:image/svg+xml,"+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='${g[0]}'/><stop offset='1' stop-color='${g[1]}'/></linearGradient></defs><rect width='400' height='400' fill='url(#g)'/><circle cx='200' cy='200' r='120' fill='#fff' opacity='.35'/><text x='200' y='245' font-size='120' text-anchor='middle'>${e}</text></svg>`)}
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2200)};
+const stars=r=>"★".repeat(Math.round(r))+" "+r;
+
+/* ===== SHOP GRID ===== */
+$("#occ").innerHTML=[["all","All"],["c","Corporate"],["w","Wedding"],["f","Festive / Diwali"],["p","Personal"]].map(o=>`<button class="chip ${o[0]=="all"?"on":""}" data-o="${o[0]}">${o[1]}</button>`).join("");
+$("#occ").onclick=e=>{if(e.target.dataset.o){occ=e.target.dataset.o;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c==e.target));render()}};
+$("#sq").oninput=render;$("#ss").onchange=render;
+function render(){
+ let l=P.map((p,i)=>({p,i})).filter(x=>(occ=="all"||x.p[3].includes(occ))&&(x.p[0]+x.p[1]).toLowerCase().includes($("#sq").value.toLowerCase()));
+ const s=$("#ss").value;l.sort((a,b)=>s=="a"?a.p[2]-b.p[2]:s=="d"?b.p[2]-a.p[2]:b.p[6]-a.p[6]);
+ $("#grid").innerHTML=l.map(({p,i})=>`<div class="card"><img src="${img(p[4],i)}" alt="${p[0]}" loading="lazy" data-q="${i}"><button class="wl" data-w="${i}" aria-label="Wishlist">${wish.includes(i)?"♥":"♡"}</button><div class="cb"><span class="st">${stars(p[5])}</span><h3>${p[0]}</h3><p>${p[1]}</p><span class="pr">${inr(p[2])}</span><div class="cbtn"><button class="btn o" data-q="${i}">Quick View</button><button class="btn" data-a="${i}">Add</button></div></div></div>`).join("")||"<p style='grid-column:1/-1;text-align:center'>No gifts found.</p>";
+}
+$("#grid").onclick=e=>{const d=e.target.dataset;if(d.a!=null)add(+d.a,1);if(d.q!=null)quick(+d.q);if(d.w!=null){const i=+d.w;wish=wish.includes(i)?wish.filter(x=>x!=i):[...wish,i];sv("nosh_wish",wish);e.target.textContent=wish.includes(i)?"♥":"♡"}};
+
+/* ===== QUICK VIEW ===== */
+function quick(i){const p=P[i];$("#modal").innerHTML=`<img src="${img(p[4],i)}" alt="${p[0]}"><div><button class="ic" style="float:right" id="mx">✕</button><span class="st">${stars(p[5])}</span><h2 style="font-size:1.9rem">${p[0]}</h2><p style="margin:10px 0">${p[1]}. Ideal for ${[...p[3]].map(c=>OC[c]).join(", ")} gifting.</p><h3>${inr(p[2])}</h3><br><span class="q"><button id="m-">−</button><span id="mq">1</span><button id="m+">+</button></span><br><br><button class="btn" id="ma">Add to Cart</button></div>`;
+ let q=1;$("#m-").onclick=()=>$("#mq").textContent=q=Math.max(1,q-1);$("#m+").onclick=()=>$("#mq").textContent=++q;
+ $("#ma").onclick=()=>{add(i,q);closeAll()};$("#mx").onclick=closeAll;$("#modal").classList.add("on");$("#ov").classList.add("on")}
+
+/* ===== CART ===== */
+function add(i,q){const p=P[i],id="p"+i,x=cart.find(c=>c.id==id);x?x.q+=q:cart.push({id,n:p[0],p:p[2],q,e:p[4],i});save();toast("Added to cart ✓")}
+function save(){sv("nosh_cart",cart);drawCart()}
+const sub=()=>cart.reduce((s,c)=>s+c.p*c.q,0);
+function totals(){const s=sub(),d=promo=="NOSH10"?Math.round(s*.1):0,dl=!s||s>=2000?0:149;return{s,d,dl,t:s-d+dl}}
+function lines(t){return`<div class="row"><span>Subtotal</span><span>${inr(t.s)}</span></div>${t.d?`<div class="row"><span>NOSH10 (10%)</span><span>−${inr(t.d)}</span></div>`:""}<div class="row"><span>Delivery</span><span>${t.dl?inr(t.dl):"Free"}</span></div><div class="row tot"><span>Total</span><span>${inr(t.t)}</span></div>`}
+function drawCart(){
+ $("#cc").textContent=cart.reduce((s,c)=>s+c.q,0);
+ $("#ci").innerHTML=cart.map(c=>`<div class="ci"><img src="${img(c.e,c.i||0)}" alt=""><div><b>${c.n}</b><br>${inr(c.p)}<br><span class="q"><button data-d="${c.id}">−</button>${c.q}<button data-u="${c.id}">+</button></span></div><button class="ic" data-r="${c.id}" aria-label="Remove">🗑</button></div>`).join("")||"<p style='padding:30px 0;text-align:center'>Your cart is empty.</p>";
+ $("#cd").innerHTML=lines(totals());$("#go").disabled=!cart.length;
+ if($("#checkout").classList.contains("on"))drawCk()}
+$("#ci").onclick=e=>{const d=e.target.dataset,x=id=>cart.find(c=>c.id==id);
+ if(d.u)x(d.u).q++;if(d.d){const c=x(d.d);c.q--;if(c.q<1)cart=cart.filter(k=>k!=c)}if(d.r)cart=cart.filter(c=>c.id!=d.r);save()};
+$("#pa").onclick=()=>{const v=$("#pc").value.trim().toUpperCase();if(v=="NOSH10"){promo=v;sv("nosh_promo",v);toast("10% off applied");drawCart()}else toast("Invalid promo code")};
+const openCart=()=>{$("#drawer").classList.add("on");$("#ov").classList.add("on")};
+function closeAll(){$("#drawer").classList.remove("on");$("#modal").classList.remove("on");$("#ov").classList.remove("on")}
+$("#cartBtn").onclick=openCart;$("#cx").onclick=closeAll;$("#ov").onclick=closeAll;
+$("#burger").onclick=()=>$("#nav").classList.toggle("on");$("#nav").onclick=()=>$("#nav").classList.remove("on");
+
+/* ===== SEPARATE CHECKOUT SECTION ===== */
+function drawCk(){$("#cs").innerHTML=cart.map(c=>`<div class="row"><span>${c.n} × ${c.q}</span><span>${inr(c.p*c.q)}</span></div>`).join("");$("#ct").innerHTML=lines(totals())}
+function showCk(on){$("#store").style.display=on?"none":"";$("#checkout").classList.toggle("on",on);window.scrollTo(0,0)}
+$("#go").onclick=()=>{closeAll();$("#cko").style.display="";$("#cod").style.display="none";showCk(true);drawCk();
+ const d=new Date();d.setDate(d.getDate()+3);$("#dd").min=d.toISOString().split("T")[0]};
+$("#back").onclick=e=>{e.preventDefault();showCk(false)};$("#cont").onclick=e=>{e.preventDefault();showCk(false)};
+$("#cof").onsubmit=e=>{e.preventDefault();if(!cart.length)return toast("Your cart is empty");
+ $("#oid").textContent="NE"+Date.now().toString().slice(-8);cart=[];promo="";sv("nosh_promo","");save();
+ $("#cko").style.display="none";$("#cod").style.display="block";window.scrollTo(0,0);e.target.reset()};
+
+/* ===== HAMPER BUILDER ===== */
+$("#bx").innerHTML=Object.keys(BOX).map((b,i)=>`<label><input type="radio" name="bx" value="${b}" ${i?"":"checked"}><span>${b} (${inr(BOX[b])})</span></label>`).join("");
+$("#fl").innerHTML=FIL.map(f=>`<label><input type="checkbox" value="${f}"><span>${f}</span></label>`).join("");
+$("#bg").innerHTML=BG.map((b,i)=>`<label><input type="radio" name="bg" value="${i}" ${i==1?"checked":""}><span>${b[0]}</span></label>`).join("");
+const FPR=150;
+function bcalc(){const b=document.querySelector("[name=bx]:checked").value,f=[...document.querySelectorAll("#fl input:checked")].map(x=>x.value),t=BOX[b]+f.length*FPR,g=BG[+document.querySelector("[name=bg]:checked").value];
+ $("#bs").innerHTML=`<div class="row"><span>${b} box</span><span>${inr(BOX[b])}</span></div>`+f.map(x=>`<div class="row"><span>${x}</span><span>${inr(FPR)}</span></div>`).join("");
+ $("#bp").textContent=inr(t);$("#bw").textContent=f.length<3?"Choose at least 3 fillings.":t<g[1]||t>g[2]?"Note: total is outside your selected budget.":"";return{b,f,t}}
+document.querySelector("#build").onchange=e=>{if(e.target.type=="checkbox"&&document.querySelectorAll("#fl input:checked").length>5){e.target.checked=false;toast("Maximum 5 fillings")}bcalc()};
+$("#badd").onclick=()=>{const{b,f,t}=bcalc();if(f.length<3)return toast("Choose 3–5 fillings");
+ cart.push({id:"c"+Date.now(),n:`Custom Hamper (${b}: ${f.join(", ")})${$("#bn").value?" for "+$("#bn").value:""}`,p:t,q:1,e:"🎀"});save();toast("Custom hamper added ✓")};
+
+/* ===== CONTENT: reviews, forms, WhatsApp, animation ===== */
+$("#rv").innerHTML=[["Corporate client","Our client gifts were beautifully packed and delivered on time. Highly recommend."],["Wedding client","The wedding hampers were the talk of the event. So elegant!"],["Diwali client","The Diwali hamper tasted wholesome and looked stunning."],["Birthday gifting","Personalised box made my sister cry happy tears."],["Anniversary gift","Thoughtful, delicious and perfectly wrapped."],["Corporate client","Dedicated manager made bulk ordering effortless."]].map(r=>`<div class="rev fd"><span class="st">★★★★★</span><p>“${r[1]}”</p><small>${r[0]}</small></div>`).join("");
+document.querySelectorAll("#wa1,.wa").forEach(a=>a.href=`https://wa.me/${WA}?text=${encodeURIComponent("Hi Nosh Ecstatic, I'd like to enquire about gifting.")}`);
+$("#simg").src=img("🪔",1);
+$("#cf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+ document.querySelector(".wa").href=`https://wa.me/${WA}?text=${encodeURIComponent(`Corporate enquiry: ${f.get("n")}, ${f.get("c")}, Qty ${f.get("q")}, Budget ₹${f.get("b")}, Date ${f.get("d")}`)}`;
+ e.target.style.display="none";$("#cok").style.display="block"};
+document.querySelectorAll(".box,.card,section>h2").forEach(x=>x.classList.add("fd"));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("v");io.unobserve(x.target)}}),{threshold:.1});
+function obs(){document.querySelectorAll(".fd:not(.v)").forEach(x=>io.observe(x))}
+new MutationObserver(()=>{document.querySelectorAll(".card:not(.fd)").forEach(c=>c.classList.add("fd"));obs()}).observe($("#grid"),{childList:true});
+render();drawCart();bcalc();obs();
+</script></body></html>
